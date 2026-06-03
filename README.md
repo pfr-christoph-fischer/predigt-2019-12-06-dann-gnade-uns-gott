@@ -1,0 +1,3 @@
+# Dann gnade uns Gott
+
+Gnade mit euch und Friede von Gott, dem Vater, und von Jesus Christus, unserem Herrn! Liebe Schwestern und Brüder in Jesus Christus, Aus dem Brief des Apostels Paulus an die Epheser lese ich den Predigttext zum heutigen…
