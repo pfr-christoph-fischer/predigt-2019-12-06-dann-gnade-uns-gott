@@ -9,7 +9,7 @@ summary: "Gnade mit euch und Friede von Gott, dem Vater, und von Jesus Christus,
 source: pfarrplaner
 source_id: "93@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Dann gnade uns Gott\"."
-audio: audio.mp3
+audio: dann-gnade-uns-gott.mp3
 audio_duration: "15:32"
 legacy_id: 93
 events:
